@@ -1,9 +1,10 @@
 
 #include <iostream>
 #include <fstream>
-#include <iomanip>
-#include <string>
 #include <vector>
+#include <string>
+#include <iomanip>
+
 using namespace std;
 
 struct Ingredient
@@ -21,12 +22,6 @@ int main()
     // Getting the ingredients from the file
     ifstream fin;
     fin.open("ingredients.txt");
-
-    if (!fin)
-    {
-        cout << "Could not open ingredients.txt" << endl;
-        return 1;
-    }
 
     Ingredient temp;
 
@@ -151,3 +146,4 @@ int main()
 
     return 0;
 }
+
