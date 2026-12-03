@@ -1,0 +1,11 @@
+Flour Tortilla,2.00,210
+Chicken,3.00,180
+Beef,3.50,220
+Rice,1.00,130
+Black Beans,1.00,110
+Cheese,1.25,110
+Lettuce,0.50,5
+Tomato,0.50,10
+Sour Cream,0.75,60
+Salsa,0.75,20
+Guacamole,1.50,100
