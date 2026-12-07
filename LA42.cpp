@@ -10,7 +10,7 @@ int main()
     double salary = 25000.00;
     bool arkansasResident = true;
 
-    // Make pointers to the variables
+    // Setting up the pointers
     string* namePtr = &name;
     int* agePtr = &age;
     double* salaryPtr = &salary;
@@ -23,7 +23,7 @@ int main()
     cout << "Salary: " << salaryPtr << endl;
     cout << "Arkansas Resident: " << residentPtr << endl;
 
-    // Print the values using pointers
+    // Print the values
     cout << "\nValues:" << endl;
     cout << "Name: " << *namePtr << endl;
     cout << "Age: " << *agePtr << endl;
@@ -32,3 +32,4 @@ int main()
 
     return 0;
 }
+ 
